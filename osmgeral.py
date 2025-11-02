@@ -30,7 +30,7 @@ screenshot_path_1 = 'osm_screenshot_1.png'
 pa.screenshot(screenshot_path_1)
 print(f"Primeiro print salvo: {screenshot_path_1}")
 
-webhook_url = "https://hook.us2.make.com/0g62u5qg7pv6repl8gosra6noombgfiv"
+webhook_url = "url webhook"
 
 with open(screenshot_path_1, 'rb') as img:
     response = requests.post(webhook_url, files={'file': img})
@@ -45,7 +45,7 @@ screenshot_path_2 = 'osm_screenshot_2.png'
 pa.screenshot(screenshot_path_2)
 print(f"Segundo print salvo: {screenshot_path_2}")
 
-webhook_url = "https://hook.us2.make.com/0g62u5qg7pv6repl8gosra6noombgfiv"
+webhook_url = "url webhook"
 
 with open(screenshot_path_1, 'rb') as img:
     response = requests.post(webhook_url, files={'file': img})
@@ -71,7 +71,7 @@ screenshot_path_1 = 'osm_screenshot_1.png'
 pa.screenshot(screenshot_path_1)
 print(f"Primeiro print salvo: {screenshot_path_1}")
 
-webhook_url = "https://hook.us2.make.com/0g62u5qg7pv6repl8gosra6noombgfiv"
+webhook_url = "url webhook"
 
 with open(screenshot_path_1, 'rb') as img:
     response = requests.post(webhook_url, files={'file': img})
@@ -86,7 +86,7 @@ screenshot_path_2 = 'osm_screenshot_2.png'
 pa.screenshot(screenshot_path_2)
 print(f"Segundo print salvo: {screenshot_path_2}")
 
-webhook_url = "https://hook.us2.make.com/0g62u5qg7pv6repl8gosra6noombgfiv"
+webhook_url = "url webhook"
 
 with open(screenshot_path_1, 'rb') as img:
     response = requests.post(webhook_url, files={'file': img})
